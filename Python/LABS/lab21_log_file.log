@@ -1,0 +1,44 @@
+============================================================
+LOG FILE : lab21_log_file.log
+SCRIPT   : solution.py
+RUN TIME : 2026-12-08 11:30:46
+STATUS   : COMPLETED
+INPUTS   : 3 scripted entries
+============================================================
+
+==================================================
+        DOCUMENT STATISTICS ANALYZER
+==================================================
+
+Select an operation:
+1. Calculate Document Statistics
+2. Display Document Content
+3. Exit
+
+Enter choice (1-3): 1
+=============== DOCUMENT REPORT ===============
+Target File      : document.txt
+Total Lines      : 4
+Total Words      : 37
+Total Characters : 279
+===============================================
+
+Select an operation:
+1. Calculate Document Statistics
+2. Display Document Content
+3. Exit
+
+Enter choice (1-3): 2
+--- Document Preview (document.txt) ---
+  1 | Artificial Intelligence is transforming modern industries.
+  2 | Python provides powerful libraries for text processing and data analysis.
+  3 | Developers use file handling to store and retrieve persistent records.
+  4 | Modular programming ensures code is clean, reusable, and easy to maintain.
+
+Select an operation:
+1. Calculate Document Statistics
+2. Display Document Content
+3. Exit
+
+Enter choice (1-3): 3
+Thank you for using Document Statistics Analyzer. Goodbye!

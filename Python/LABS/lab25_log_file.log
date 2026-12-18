@@ -1,0 +1,31 @@
+============================================================
+LOG FILE : lab25_log_file.log
+SCRIPT   : solution.py
+RUN TIME : 2026-12-08 11:49:56
+STATUS   : COMPLETED
+INPUTS   : 8 scripted entries
+============================================================
+
+==================================================
+        SCIENTIFIC DATA PROCESSING
+==================================================
+How many experimental readings (n)? 4
+Enter reading 1: 12.5
+Enter reading 2: abc
+[ERROR] Please enter a valid decimal number.
+Enter reading 2: 13.1
+Enter reading 3: 11.8
+Enter reading 4: 14.2
+--------------------------------------------------
+Original readings : [12.5 13.1 11.8 14.2]
+Dimensions (ndim) : 1
+Shape             : (4,)
+Total elements    : 4
+Data type (dtype) : float64
+Baseline array    : [0. 0. 0. 0.]
+Enter adjustment value (offset): 2.5
+Enter multiplier value (factor): 1.5
+--------------------------------------------------
+Readings + offset : [15.  15.6 14.3 16.7]
+Readings * factor : [18.75 19.65 17.7  21.3 ]
+==================================================

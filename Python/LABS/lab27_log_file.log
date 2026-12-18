@@ -1,0 +1,35 @@
+============================================================
+LOG FILE : lab27_log_file.log
+SCRIPT   : solution.py
+RUN TIME : 2026-12-08 11:52:10
+STATUS   : COMPLETED
+INPUTS   : 9 scripted entries
+============================================================
+
+==================================================
+              DATA ANALYSIS TOOL
+==================================================
+How many numerical values (n)? 0
+[ERROR] The number of values must be at least 1.
+How many numerical values (n)? 6
+Enter value 1: 45
+Enter value 2: 52
+Enter value 3: abc
+[ERROR] Please enter a valid number.
+Enter value 3: 61.5
+Enter value 4: 78
+Enter value 5: 39
+Enter value 6: 85
+--------------------------------------------------
+Dataset            : [45.  52.  61.5 78.  39.  85. ]
+Sum                : 360.50
+Mean (average)     : 60.08
+Minimum            : 39.00
+Maximum            : 85.00
+Variance (np.var)  : 280.20
+Std Dev (np.std)   : 16.74
+--------------------------------------------------
+Spread Insight: HIGH variation (values are widely spread out).
+Values above the mean: [61.5 78.  85. ]
+Count of values above the mean: 3
+==================================================

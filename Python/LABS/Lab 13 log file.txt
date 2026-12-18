@@ -1,0 +1,14 @@
+INVENTORY CONTROL SYSTEM - ACTIVITY LOG
+=======================================
+
+Example activity records:
+
+User viewed inventory.
+Marker added to inventory.
+Pen removed from inventory.
+Inventory sorted alphabetically.
+User exited the system.
+
+Note:
+This is an example log file. Your Python program will append new
+activity records automatically when write_log() is called.

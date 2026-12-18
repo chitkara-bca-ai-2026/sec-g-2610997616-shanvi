@@ -1,0 +1,84 @@
+============================================================
+LOG FILE : lab22_log_file.log
+SCRIPT   : solution.py
+RUN TIME : 2026-12-08 11:38:33
+STATUS   : COMPLETED
+INPUTS   : 10 scripted entries
+============================================================
+
+==================================================
+            KEYWORD SEARCH UTILITY
+==================================================
+
+Select an operation:
+1. Search Keyword
+2. View Full Document
+3. Exit
+
+Enter choice (1-3): 1
+Enter keyword to search: company
+
+--- Search Results for 'company' ---
+Line 1: Annual Report 2026: The company achieved record revenue growth this year.
+Line 5: Next year the company plans to invest in research, training, and sustainable growth.
+----------------------------------------
+Lines with matches : 2
+Total occurrences  : 2
+
+Select an operation:
+1. Search Keyword
+2. View Full Document
+3. Exit
+
+Enter choice (1-3): 1
+Enter keyword to search: GROWTH
+
+--- Search Results for 'GROWTH' ---
+Line 1: Annual Report 2026: The company achieved record revenue growth this year.
+Line 5: Next year the company plans to invest in research, training, and sustainable growth.
+----------------------------------------
+Lines with matches : 2
+Total occurrences  : 2
+
+Select an operation:
+1. Search Keyword
+2. View Full Document
+3. Exit
+
+Enter choice (1-3): 1
+Enter keyword to search: banana
+
+--- Search Results for 'banana' ---
+[NOT FOUND] 'banana' does not appear in report.txt.
+
+Select an operation:
+1. Search Keyword
+2. View Full Document
+3. Exit
+
+Enter choice (1-3): 1
+Enter keyword to search:
+[ERROR] Keyword cannot be empty.
+
+Select an operation:
+1. Search Keyword
+2. View Full Document
+3. Exit
+
+Enter choice (1-3): 2
+
+--- Full Document (report.txt) ---
+Annual Report 2026: The company achieved record revenue growth this year.
+The sales team expanded into three new regions across Asia and Europe.
+Customer satisfaction improved after the new support system was launched.
+The finance department reduced operating costs by streamlining vendor contracts.
+Next year the company plans to invest in research, training, and sustainable growth.
+
+Select an operation:
+1. Search Keyword
+2. View Full Document
+3. Exit
+
+Enter choice (1-3): 3
+
+Thank you for using the Keyword Search Utility. Goodbye!

@@ -1,0 +1,53 @@
+============================================================
+LOG FILE : lab24_log_file.log
+SCRIPT   : solution.py
+RUN TIME : 2026-12-08 11:49:56
+STATUS   : COMPLETED
+INPUTS   : 4 scripted entries
+============================================================
+
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 1
+=============== ALL STUDENTS ===============
+No.   Name          Marks   Subject
+--------------------------------------------
+1     Aman          78      Mathematics
+2     Riya          45      Physics
+3     Karan         92      Chemistry
+4     Neha          50      Biology
+5     Rohit         63      Mathematics
+6     Simran        38      English
+--------------------------------------------
+Total students: 6
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 2
+======== STUDENTS SCORING ABOVE 50 ========
+No.   Name          Marks   Subject
+--------------------------------------------
+1     Aman          78      Mathematics
+2     Karan         92      Chemistry
+3     Rohit         63      Mathematics
+--------------------------------------------
+Matching students: 3
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 7
+[ERROR] Invalid choice. Please enter 1, 2 or 3.
+
+Select an operation:
+1. Display All Students from CSV
+2. Filter Students (Marks > 50)
+3. Exit
+Enter choice (1-3): 3
+Thank you for using Student Result Analysis System. Goodbye!
